@@ -1,17 +1,16 @@
-[Main.cpp](src/main.cpp) is the core vision file used in FRC Team 401's Vision code.
+[Main.cpp](https://github.com/and3212/FRC_2017_Vision/blob/master/src/main.cpp) is the core vision file used in FRC Team 401's Vision code.
 
 Setup: Lines 18-80
-
 These lines set up the basic variables and configuration for the code which can be configured for each team's needs.
- 
+
 Set custom values on the following lines:
 
 Debug: 15
 
-```cpp
- //Enable to see debug windows and print statements
- bool debug = true;
- ```
+```c++
+//Enable to see debug windows and print statements
+bool debug = true;
+```
 
 Current Camera: 26
 ```cpp
@@ -26,13 +25,13 @@ int H[2] = {58, 62};
 int S[2] = {253, 255};
 int V[2] = {120, 185};
 ```
-    
+
 Focal Length: 52
 ```cpp
 // You can find this value by running flCalculator
 double focalLength = 524.9;
 ```
-    
+
 Image Width, Height, and Camera FOV: 55 - 57
 ```cpp
 // Our camera has a view of 640x480 pixels and a FOV of 75 degrees
@@ -40,7 +39,7 @@ int imageWidth = 640,
     imageHeight = 480;
 double cameraFOV = 75.0, 
 ```
-    
+
 Contour Filtering: 69 - 79
 ```cpp
 // Parameters can be found using GRIP
@@ -56,6 +55,6 @@ double minArea = 57,
    minRatio = 1.0,
    maxRatio = 6.0;
 ```
-           
+
 >For GRIP use the following pipeline
 >-- Camera > HSV Filter > Find Contours > Filter Contours

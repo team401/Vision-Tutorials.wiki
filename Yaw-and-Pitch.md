@@ -37,4 +37,4 @@ Center.x is the X coordinate of the goal (orange dot) and imageWidth is how many
 Center.y is the Y coordinate of the goal (orange dot) and imageHeight is how many pixels tall our frame is (in my case, 480)
 >pitch = ((center.y - ((imageHeight / 2) - 0.5)) * verticalDPP);
 
-With this information we can now have our robot turn to align itself with the goal
+With this information we can now have our robot turn to align itself with the goal!

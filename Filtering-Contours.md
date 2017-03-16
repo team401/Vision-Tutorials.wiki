@@ -6,6 +6,6 @@ For example, several years ago at a competition in Virginia, there was a giant V
 
 A very easy way to figure out what the best contour filtering values you want is to use [GRIP](https://github.com/WPIRoboticsProjects/GRIP), which is a wonderful and easy way to rapidly test vision pipelines before implementing it into your own code. For example, we can quickly find the best filtering parameters and see the result live. 
 
-![GRIP](http://i.imgur.com/sqnp5lr.png)
+![GRIP](http://i.imgur.com/AUgFN0I.jpg)
 
 **NOTE:** Realize the image above has a _**huge**_ Hue range and normally it would be much tighter and almost all of that noise wouldn't be there, this is to demonstrate the power of contour filtering.

@@ -1,5 +1,3 @@
-Distance Detection
-===================
 Distance calculation from a static image is a very complicated thing, but it doesn't have to be too bad. Here I will give a basic explanation of how we do it and what some things such as focal length really are.
 
 ------

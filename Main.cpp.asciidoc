@@ -1,4 +1,4 @@
-[Main.cpp](https://github.com/and3212/FRC_2017_Vision/blob/master/src/main.cpp) is the core vision file used in FRC Team 401's Vision code.
+https://github.com/and3212/FRC_2017_Vision/blob/master/src/main.cpp[Main.cpp] is the core vision file used in FRC Team 401's Vision code.
 
 Setup: Lines 18-80
 These lines set up the basic variables and configuration for the code which can be configured for each team's needs.

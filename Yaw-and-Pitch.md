@@ -1,4 +1,4 @@
-Yaw and pitch are the values that we use to figure out how much our robot should turn in both the X and the Y plane to align itself with the goal.
+Yaw and pitch are the values that we find in some simple [equations](#yp) to figure out how far our robot should turn in both the X and the Y plane to align itself with the goal.
 
 ------
 Yaw and Pitch Calculations
@@ -27,4 +27,14 @@ Now we compare the center of the goal relative to the center of the entire image
 
 ![PrestonHatesC++](http://imgur.com/Q39XsCe.jpg)
 
-Comparing these against each other allow us to see how many degrees our robot should turn in each direction to perfectly align with the target.
+Comparing these against each other allow us to see how many degrees our robot should turn in each direction to perfectly align with the target. The equations for this are as follows.
+
+-----
+<a name="yp"></a>
+Center.x is the X coordinate of the goal (orange dot) and imageWidth is how many pixels wide our frame is (in my case, 640)
+>yaw = ((center.x - ((imageWidth / 2) - 0.5)) * horizontalDPP);
+
+Center.y is the Y coordinate of the goal (orange dot) and imageHeight is how many pixels tall our frame is (in my case, 480)
+>pitch = ((center.y - ((imageHeight / 2) - 0.5)) * verticalDPP);
+
+With this information we can now have our robot turn to align itself with the goal

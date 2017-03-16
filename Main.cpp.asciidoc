@@ -15,7 +15,7 @@ bool debug = true;
 Current Camera: 26
 ```cpp
 // Type $(ls /dev/video*) into a terminal to find out what number should be inside cap()
-cv::VideoCapture cap(1);
+cv::VideoCapture cap(0);
 ```
 
 HSV ranges: 42 - 44

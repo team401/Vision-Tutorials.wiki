@@ -6,7 +6,7 @@ Code
 - [hsvFinder.cpp](http://github.com/and3212/FRC_2017_Vision/wiki/hsvFinder.cpp)
 
 Camera
-- [Contour Detection and Filtering](https://github.com/and3212/FRC_2017_Vision/wiki/Contour-Detection-and-Filtering)
+- [Filtering Contours](https://github.com/and3212/FRC_2017_Vision/wiki/Filtering-Contours)
 - [Color Spaces](https://github.com/and3212/FRC_2017_Vision/wiki/Color-Spaces)
 - [Camera Settings](https://github.com/and3212/FRC_2017_Vision/wiki/Camera-Settings)
 

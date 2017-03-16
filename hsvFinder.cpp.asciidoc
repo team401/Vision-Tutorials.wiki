@@ -12,6 +12,7 @@ I set camera settings using a program called **https://www.google.com/search?sou
 image::http://i.imgur.com/M4wn9SO.png[]
 
 <a name="settings"></a>
+
 The settings we are using are the following:
 
   - Brightness: 0

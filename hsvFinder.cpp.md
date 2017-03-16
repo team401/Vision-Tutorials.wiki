@@ -1,5 +1,5 @@
 [hsvFinder.cpp](https://github.com/and3212/FRC_2017_Vision/blob/master/src/hsvFinder.cpp) is the file that helps a programmer easily find the HSV values of their target so it is much easier to create a range.
-The only variable you might have to change is the camera number, which I explained above in the [Main.cpp](https://github.com/and3212/FRC_2017_Vision/wiki/Main.cpp) section. 
+The only variable you might have to change is the camera number, which I explained above in the [main.cpp](https://github.com/and3212/FRC_2017_Vision/wiki/main.cpp) section. 
 
 Just click on the pixel you want and it will return the HSV value of that spot, you can then create the range yourself. In my experience you want H and S to be extremely tight, and V is more dependent on your camera settings. These are the ranges that I have for this year:
 

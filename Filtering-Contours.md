@@ -6,4 +6,4 @@ A very easy way to figure out what the best contour filtering values you want is
 
 ![GRIP](http://i.imgur.com/sqnp5lr.png)
 
-**Note:** Realize the image below has a _**huge**_ Hue range and normally it would be much tighter and almost all of that noise wouldn't be there, this is to demonstrate the power of contour filtering.
+**Note:** Realize the image above has a _**huge**_ Hue range and normally it would be much tighter and almost all of that noise wouldn't be there, this is to demonstrate the power of contour filtering.

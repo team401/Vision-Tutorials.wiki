@@ -1,8 +1,8 @@
-You may have seen the term HSV appear in my code, this is a type of colorspace. The most common color space is RGB, or Red, Green, Blue. In OpenCV we swap the red and green and it is referred to as BGR. This is a very convient way to display color as those are the three colors of pixels in our screens. The color space can be represented by something like this.
+You may have seen the term HSV appear in my code, this is a type of colorspace. The most common color space is RGB, or Red, Green, Blue. In OpenCV we swap the red and green channels and it is referred to as BGR. This is a very convenient way to display color as those are the three colors of pixels in our screens. The color space can be represented by something like this.
 
 ![bgr](https://www.sessions.edu/wp-content/themes/divi-child/color-calculator/wheel-5-ryb.png)
 
-HSV is just another way to get the same information, however it is easier to pick out the shade of your LED ring color out. HSV stands for Hue, Saturation, and Value, and the color space is more of a 3D space that looks like this.
+HSV is just another way to get the same information, however it is easier to pick out a shade of a specific color. HSV stands for Hue, Saturation, and Value, and the color space is more of a 3D space that looks like this.
 
 ![hsv](https://i.stack.imgur.com/mkq1P.png)
 

@@ -55,6 +55,4 @@ double minArea = 57,
    minRatio = 1.0,
    maxRatio = 6.0;
 ```
-
->For GRIP use the following pipeline
->-- Camera > HSV Filter > Find Contours > Filter Contours
+`For GRIP use the following pipeline -- Camera > HSV Filter > Find Contours > Filter Contours`

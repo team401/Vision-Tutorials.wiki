@@ -10,5 +10,7 @@ This causes a huge difference in the picture that your camera captures, and the 
 
 You can also see that normal fluorescent lights appear to be black, and the only real bright object is the goal which is glowing a nice green that is very easy to pick out against the bright red background.
 
+**Note:** It is very important to turn off **all** auto-modes on your camera, you want everything to be consistent.
+
 ---------
 You can find my camera settings from this year [here](https://github.com/and3212/FRC_2017_Vision/wiki/hsvFinder.cpp#settings).

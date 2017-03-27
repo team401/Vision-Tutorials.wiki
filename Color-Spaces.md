@@ -6,14 +6,15 @@ HSV is just another way to get the same information, however it is easier to pic
 
 ![hsv](https://i.stack.imgur.com/mkq1P.png)
 
-Hue: 0-359 degrees = color
-
-Saturation: 0-100% = darkness
-
-Value: 0-100% = whiteness
+- Hue: 0 - 359° = color
+- Saturation: 0 - 100% = darkness
+- Value: 0 - 100% = whiteness
 
 
-**NOTE:** OpenCV tries to save memory by making everything an 8-bit number, which is 0-255. While setting Hue you just divide the number by two, as for Saturation/Value, your number/255 will be the same as your percentage.
+**NOTE:** OpenCV tries to save memory by making everything an 8-bit number, which is 0-255. This means that:
+- Hue: θ / 2 = H
+- Saturation: % * 255 = S
+- Value: % * 255 = V
 
 ---------
 LED Ring Color Choice

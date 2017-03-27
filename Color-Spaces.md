@@ -10,7 +10,7 @@ Hue: 0-359 degrees, color
 Saturation: 0-100%, darkness
 Value: 0-100%, whiteness
 
-*NOTE*: OpenCV tries to save memory by making everything an 8-bit number, which is 0-255. While setting Hue you just divide the number by two, and for Saturation/Value the value/255 will be the same as your percentage.
+**NOTE:** OpenCV tries to save memory by making everything an 8-bit number, which is 0-255. While setting Hue you just divide the number by two, as for Saturation/Value, your number/255 will be the same as your percentage.
 
 ---------
 LED Ring Color Choice
